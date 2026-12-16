@@ -4,6 +4,13 @@ Projects from my Electrical and Computer Engineering coursework at Oregon State 
 
 ## Projects
 
+### [Electric Moped LV Regulator](Electric_Moped_LV_Regulator) (KiCad)
+Power and lighting board for a gas-to-electric moped conversion (senior design capstone). Steps a 76 V Li-ion pack down to 12 V and 5 V rails and switches the lights and horn. Designed, built and tested.
+- Current-mode synchronous buck (UCC38C45, UCC27712, 150 V MOSFETs) with current-transformer sensing
+- Start-up bias supply that hands off to a bootstrap from the 12 V rail
+- 2 A 5 V buck for logic and display
+- Six protected high-side output channels with a 555-based turn-signal flasher
+
 ### [Reliable Data Transmission](Network/Reliable_Data_Transmission) (Python)
 A reliable data transfer (RDT) layer that sends a message correctly over a simulated unreliable channel that can drop, delay, reorder, and corrupt segments.
 - Pipelined sending with sequence numbers and acknowledgments
@@ -34,4 +41,4 @@ gcc -std=gnu99 -o smallsh small_shell.c
 ```
 
 ## Skills
-C, C++, Python, Verilog, AVR Assembly, Linux/POSIX, networking, KiCad, LTspice, FPGA
+C, C++, Python, Verilog, AVR Assembly, Linux/POSIX, networking, KiCad, LTspice, FPGA, power electronics
